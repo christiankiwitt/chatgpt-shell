@@ -59,8 +59,19 @@ Explain something.
 `diff <A> <B>`
 Compare two things.
 
+#reconsider
+sudo reconsider
+sudo reconsider --from-scratch
+
+`reconsider`
+Re-evaluate the previous answer.
+
+`sudo reconsider`
+Discard the previous reasoning as an anchor and solve the question anew.
+
 `sudo reconsider`
 Re-evaluate the previous answer.
+
 
 ## Rules
 
