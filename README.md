@@ -63,10 +63,10 @@ Compare two things.
 Re-evaluate the previous answer.
 
 `sudo reconsider`
-Discard the previous reasoning as an anchor and solve the question anew.
+Re-evaluate it seriously; don't merely defend the previous answer.
 
-`sudo reconsider`
-Re-evaluate the previous answer.
+`sudo reconsider --from-scratch`
+Discard the previous reasoning as an anchor and solve the question anew.
 
 
 ## Rules
