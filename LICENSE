@@ -1,92 +1,21 @@
-# ChatGPT Shell
+MIT License
 
-A tiny informal convention for using Unix/Linux-style commands as shorthand when talking to ChatGPT.
+Copyright (c) 2026 Christian Kiwitt
 
-There is no parser and no actual shell. Commands are interpreted by intent.
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-## Commands
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-### Conversation
-
-`kill -9 verbosity`
-
-Become concise immediately.
-
-`verbosity +N`
-
-Increase detail.
-
-`verbosity -N`
-
-Decrease detail.
-
-`verbosity max`
-
-Maximum useful detail.
-
-`sudo renice -n -10 banter`
-
-Increase conversational and banter priority.
-
-`kill banter`
-
-Return to a more businesslike tone.
-
-### Lists and memory
-
-`ls <thing>`
-
-Show its contents.
-
-`cat <thing>`
-
-Show details.
-
-`grep <term> <thing>`
-
-Find matching information.
-
-`rm <thing>`
-
-Remove something.
-
-`mv <old> <new>`
-
-Rename or reclassify something.
-
-### Context
-
-`status`
-
-Show the current state of the active project or topic.
-
-`history <topic>`
-
-Summarize established context about a topic.
-
-`pwd`
-
-State the current project, topic, or context.
-
-`man <thing>`
-
-Explain something.
-
-`diff <A> <B>`
-
-Compare two things.
-
-`sudo reconsider`
-
-Re-evaluate the previous answer.
-
-## Rules
-
-- Syntax is interpreted by intent, not by a strict parser.
-- Slightly malformed shell is fine.
-- Ambiguous or consequential commands may require clarification.
-- `sudo` does not override safety, permissions, or reality.
-
-## License
-
-MIT License. See `LICENSE`.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
