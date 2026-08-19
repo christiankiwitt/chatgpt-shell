@@ -19,6 +19,9 @@ Decrease detail.
 `verbosity max`
 Maximum useful detail.
 
+`verbosity def`
+Default verbosity
+
 `sudo renice -n -10 banter`
 Increase conversational/banter priority.
 
